@@ -25,6 +25,6 @@
 
 | Core & Frontend | Backend & Databases | Cloud & Tools |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,react,tailwind,bootstrap" alt="Frontend Stack" width="240" /> | <img src="https://skillicons.dev/icons?i=python,django,fastapi,php,dotnet,postgres,mysql" alt="Backend Stack" width="210" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/datagrip/datagrip-original.svg" alt="DataGrip" title="DataGrip" width="26" height="26" /> | <img src="https://skillicons.dev/icons?i=vercel,docker,github,git,postman,figma" alt="Tools & DevOps" width="178" /> <img src="https://cdn.simpleicons.org/fortinet" alt="FortiClient VPN" title="FortiClient VPN" width="26" height="26" /> |
+| <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,react,tailwind,bootstrap" alt="Frontend Stack" width="258" /> | <img src="https://skillicons.dev/icons?i=python,django,fastapi,php,dotnet,postgres,mysql" alt="Backend Stack" width="226" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/datagrip/datagrip-original.svg" alt="DataGrip" title="DataGrip" width="28" height="28" /> | <img src="https://skillicons.dev/icons?i=vercel,docker,github,git,postman,figma" alt="Tools & DevOps" width="192" /> <img src="https://cdn.simpleicons.org/fortinet" alt="FortiClient VPN" title="FortiClient VPN" width="28" height="28" /> |
 
 </div>
