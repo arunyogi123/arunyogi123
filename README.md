@@ -25,6 +25,6 @@
 
 | Core & Frontend | Backend & Databases | Cloud & Tools |
 | :---: | :---: | :---: |
-| <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,react,tailwind" alt="Frontend Stack" width="240" /> | <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,php,java" alt="Backend Stack" width="240" /> | <img src="https://skillicons.dev/icons?i=vercel,docker,github,git,postman,figma" alt="Tools & DevOps" width="240" /> |
+| <img src="https://skillicons.dev/icons?i=html,css,js,ts,nextjs,react,tailwind,bootstrap" alt="Frontend Stack" width="240" /> | <img src="https://skillicons.dev/icons?i=python,django,fastapi,php,dotnet,postgres,mysql" alt="Backend Stack" width="210" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/datagrip/datagrip-original.svg" alt="DataGrip" title="DataGrip" width="26" height="26" /> | <img src="https://skillicons.dev/icons?i=vercel,docker,github,git,postman,figma" alt="Tools & DevOps" width="240" /> |
 
 </div>
