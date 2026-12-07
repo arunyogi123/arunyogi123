@@ -2,7 +2,7 @@
 
 # Arun Yogi 👋
 
-### Python • AI • C# • JavaScript • TypeScript
+### Python • C# • AI • JavaScript • TypeScript
 
 ---
 
